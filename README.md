@@ -18,3 +18,4 @@ View your app in AI Studio: https://ai.studio/apps/68caa889-b2ae-4ec2-a0fa-b8570
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+v1
