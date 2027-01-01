@@ -1,0 +1,6 @@
+{
+  "name": "Bachle Baper Nam — Official Game Portfolio",
+  "description": "Official portfolio website for Bachle Baper Nam (বাঁচলে বাপের নাম), an independent Android trap & troll platformer game created by Md. Atik Rahman.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
